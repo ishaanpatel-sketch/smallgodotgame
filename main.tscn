@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://c6lbgddmt0epp"]
+
+[ext_resource type="Texture2D" uid="uid://ba4a5ev42ve1o" path="res://wallpaper.webp" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://b8wsktjt5drd5" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://c0f35i6jiocrb" path="res://a-cartoon-soccer-player-with-a-beard-and-a-blue-shirt-vector-removebg-preview.png" id="3_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bmr58au3xgo5x" path="res://download-removebg-preview.png" id="4_7mycd"]
+[ext_resource type="Texture2D" uid="uid://cnipqct8rc2nh" path="res://download-removebg-preview (1).png" id="5_272bh"]
+[ext_resource type="Texture2D" uid="uid://pnb60fmwuf6r" path="res://0-removebg-preview.png" id="6_7mycd"]
+
+[node name="Main" type="Node2D" unique_id=2071666794]
+
+[node name="background" type="Sprite2D" parent="." unique_id=645896963]
+position = Vector2(577, 324)
+scale = Vector2(0.45820314, 0.45966622)
+texture = ExtResource("1_0xm2m")
+
+[node name="Player" parent="." unique_id=1864521661 instance=ExtResource("1_ig7tw")]
+position = Vector2(40, 168)
+
+[node name="messi" type="Sprite2D" parent="." unique_id=1156015867]
+position = Vector2(434, 441)
+scale = Vector2(0.556, 0.492)
+texture = ExtResource("3_lquwl")
+
+[node name="soccer ball" type="Sprite2D" parent="." unique_id=1313527644]
+position = Vector2(528.0001, 556)
+scale = Vector2(0.431677, 0.43243244)
+texture = ExtResource("4_7mycd")
+
+[node name="car" type="Sprite2D" parent="." unique_id=2056813966]
+position = Vector2(932, 435)
+scale = Vector2(1.3571428, 1.2541667)
+texture = ExtResource("5_272bh")
+
+[node name="Rocco" type="Sprite2D" parent="." unique_id=1850731643]
+position = Vector2(911, 353.00003)
+scale = Vector2(0.69950765, 0.32967475)
+texture = ExtResource("6_7mycd")
+
+[node name="Label" type="Label" parent="." unique_id=410911870]
+offset_left = 147.0
+offset_top = 20.0
+offset_right = 1051.0
+offset_bottom = 186.0
+theme_override_colors/font_color = Color(0.8784314, 0.6117647, 0.9411765, 1)
+theme_override_font_sizes/font_size = 28
+text = "Messi, Ronaldo, and Rocco having fun playing soccer with a GT3 RS!
+"
